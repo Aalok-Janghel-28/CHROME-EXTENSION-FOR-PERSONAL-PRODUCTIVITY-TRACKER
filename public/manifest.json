@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Personal Productivity Tracker",
+  "version": "1.0.0",
+  "description": "Track your browsing activity, set daily goals, and visualize productivity trends",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Personal Productivity Tracker"
+  },
+  "icons": {
+    "16": "icons/icon-16.svg",
+    "48": "icons/icon-48.svg",
+    "128": "icons/icon-128.svg"
+  }
+}
